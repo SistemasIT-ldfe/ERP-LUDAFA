@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "pages": "npm test && npm run build && node pages.js",
     "dev": "vite",
     "build": "vite build && node portable.js",
     "preview": "vite preview",
